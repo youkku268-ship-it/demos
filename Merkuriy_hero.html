@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Меркурий</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Inter',sans-serif;background:#0A0B10;color:#F0F2F5;line-height:1.6}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+    header{padding:20px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #222}
+    .logo{font-weight:800;font-size:22px;color:#fff}
+    .hero{padding:150px 5% 100px;text-align:center;background:linear-gradient(rgba(10,11,16,.8),rgba(10,11,16,1)),url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2000&auto=format&fit=crop') center/cover;border-bottom:1px solid #222}
+    .hero h1{font-size:clamp(42px,7vw,86px);line-height:1.05;font-weight:800;letter-spacing:-2px}
+    .hero h1 span{color:#4F7CFF}
+    .hero p{font-size:20px;color:#8B92A5;max-width:600px;margin:24px auto 40px}
+    .btn{background:#4F7CFF;color:#fff;padding:15px 34px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:50px 0;text-align:center;border-bottom:1px solid #222}
+    .stats b{font-size:40px;display:block;color:#4F7CFF}
+    .stats span{font-size:12px;color:#8B92A5;text-transform:uppercase}
+    .sec{padding:90px 0}
+    .sec h2{font-size:36px;text-align:center;margin-bottom:50px;font-weight:800}
+    .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+    .s-card{background:#12141C;border:1px solid #222;border-radius:12px;padding:28px}
+    .s-card h3{font-size:20px;margin-bottom:8px}
+    .s-card p{color:#8B92A5;font-size:14px;margin-bottom:14px}
+    .s-card span{font-size:22px;font-weight:700;color:#4F7CFF}
+    .f-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;text-align:center}
+    .f{background:#12141C;border:1px solid #222;border-radius:12px;padding:28px}
+    .f b{font-size:32px;display:block;margin-bottom:10px}
+    .r-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+    .r{background:#12141C;border:1px solid #222;border-radius:12px;padding:28px;font-style:italic}
+    .r b{display:block;margin-top:12px;color:#8B92A5;font-style:normal}
+    .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .g{height:240px;background-size:cover;background-position:center;border-radius:10px}
+    .cta{background:#12141C;text-align:center;padding:90px 20px;border-top:1px solid #222}
+    .cta h2{font-size:40px;margin-bottom:12px}
+    .cta p{color:#8B92A5;margin-bottom:30px}
+    .cta input{padding:15px;border-radius:8px;border:1px solid #333;background:#0A0B10;color:#fff;margin:5px;width:200px}
+    .contacts{margin-top:30px}
+    .contact-btn{display:inline-block;padding:12px 24px;border:1px solid #333;border-radius:8px;color:#fff;text-decoration:none;margin:6px}
+    footer{text-align:center;padding:40px;color:#8B92A5;font-size:13px;border-top:1px solid #222}
+    @media(max-width:800px){.stats{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr}}
+    </style></head><body>
+    <header><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;width:100%"><div class="logo">Меркурий</div><div>+7 (900) 027-17-09</div></div></header>
+    <section class="hero"><h1>Строим<br><span>надёжно.</span><br>Сдаём в срок.</h1><p>Меркурий — строительство и ремонт под ключ в Челябинск</p><a href="#cta" class="btn">Обсудить проект</a></section>
+    <div class="wrap"><div class="stats"><div><b>10+</b><span>лет опыта</span></div><div><b>282+</b><span>клиентов</span></div><div><b>4.9</b><span>рейтинг</span></div><div><b>98%</b><span>рекомендуют</span></div></div></div>
+    <section class="sec"><div class="wrap"><h2>Услуги</h2><div class="grid3"><div class="s-card"><h3>Проектирование</h3><p>Архитектурный проект, 3D-визуализация</p><span>от 50 000 ₽</span></div><div class="s-card"><h3>Фундамент</h3><p>Монолитный, ленточный, свайный</p><span>от 500 000 ₽</span></div><div class="s-card"><h3>Стены и кровля</h3><p>Газобетон, кирпич, металлочерепица</p><span>от 800 000 ₽</span></div><div class="s-card"><h3>Отделка под ключ</h3><p>Черновая и чистовая, инженерия</p><span>от 15 000 ₽/м²</span></div><div class="s-card"><h3>Фасадные работы</h3><p>Утепление, штукатурка, облицовка</p><span>от 5 000 ₽/м²</span></div><div class="s-card"><h3>Благоустройство</h3><p>Ландшафт, дорожки, заборы</p><span>по проекту</span></div></div></div></section>
+    <section class="sec" style="background:#0D0E14"><div class="wrap"><h2>Почему мы</h2><div class="f-grid"><div class="f"><b>📐</b><h4>Свой проект</h4><p>Индивидуальная архитектура.</p></div><div class="f"><b>💰</b><h4>Фиксированная смета</h4><p>Перерасход менее 2%.</p></div><div class="f"><b>🛡</b><h4>Гарантия 5 лет</h4><p>На конструктив и инженерию.</p></div><div class="f"><b>👷</b><h4>Своя бригада</h4><p>Без субподрядов.</p></div></div></div></section>
+    <section class="sec"><div class="wrap"><h2>Работы</h2><div class="gal"><div class="g" style="background-image:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=800&auto=format&fit=crop')"></div><div class="g" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop')"></div><div class="g" style="background-image:url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=800&auto=format&fit=crop')"></div><div class="g" style="background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800&auto=format&fit=crop')"></div><div class="g" style="background-image:url('https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?q=80&w=800&auto=format&fit=crop')"></div><div class="g" style="background-image:url('https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=800&auto=format&fit=crop')"></div></div></div></section>
+    <section class="sec" style="background:#0D0E14"><div class="wrap"><h2>Отзывы</h2><div class="r-grid"><div class="r"><p>«Построили дом за 10 месяцев. Смета не выросла.»</p><b>— Анна К.</b></div><div class="r"><p>«Всё по-другому: договор, график, отчёты.»</p><b>— Михаил В.</b></div><div class="r"><p>«Дизайнер попала в наш вкус с первого раза.»</p><b>— Елена С.</b></div></div></div></section>
+    <section class="cta" id="cta"><h2>Обсудить проект</h2><p>Оставьте заявку — перезвоним за 15 минут.</p><form action="https://formsubmit.co/youkku268@gmail.com" method="POST"><input name="Имя" placeholder="Ваше имя" required><input name="Телефон" placeholder="Телефон" required><button class="btn" type="submit">Отправить</button></form><div class="contacts"><a href="tel:+7 (900) 027-17-09" target="_blank" class="contact-btn">📞 +7 (900) 027-17-09</a><a href="https://wa.me/79000271709" target="_blank" class="contact-btn">WhatsApp</a></div></section>
+    <footer>Меркурий · Свердловский тракт, 5, корп. 1, Челябинск Челябинск · Строительство и ремонт под ключ</footer></body></html>
